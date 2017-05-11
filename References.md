@@ -1,8 +1,6 @@
 Welcome to the Selenium-learning wiki!
 
-# This repository contains Selenium-WebDriver related learning. 
-
-References: 
+# References for Automation Testing Tools
 
 Functionality testing - 
 - *Selenium HQ:* http://www.seleniumhq.org/
