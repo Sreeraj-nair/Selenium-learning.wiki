@@ -6,3 +6,15 @@ Important references:
 
 Selenium HQ: http://www.seleniumhq.org/
 
+Selenium WebDriver Java documentation: http://seleniumhq.github.io/selenium/docs/api/java/index.html
+
+TestNG framework: http://testng.org/doc/
+
+Appium IO: http://appium.io
+
+SauceLabs: https://saucelabs.com/ 
+
+
+
+
+
